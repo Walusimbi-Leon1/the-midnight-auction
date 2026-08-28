@@ -1,0 +1,23 @@
+{
+  "title": "The Midnight Auction",
+  "subtitle": "Bid Your Secret. Win the Relic. Lose Your Name.",
+  "genre": "Competition / Mystery Thriller",
+  "author": "Walusimbi Leon (SGSS)",
+  "description": "Twelve wealthy strangers receive a black invitation to an underground auction where the lots are priceless and the currency is confession. Each round they bid with their darkest secret, their rarest skill, or a possession they'd never surrender — and the highest bidder wins a piece of a lost artifact that grants its owner one impossible wish. But every bid is recorded, and the final lot is the bidders themselves. Outbid, and you're erased from the world.",
+  "style": "Noir-glamour prose: smoky rooms, whispered deals, unreliable narrators. Tense, dialogue-driven, twist-heavy. Think Mr. Beast's mega-prize spectacle filtered through a heist movie.",
+  "characters": "The Host (a faceless curator in a porcelain mask), Isolde Vane (art forger bidding her way to freedom), Renner (ex-assassin who auctions his last kill), Madame Okwu (matriarch trading family secrets), The Intern (the only one who can't afford to lose). Each bidder is both prey and predator.",
+  "setting": "A rotating series of sealed ballrooms beneath major cities — Tokyo, Venice, Lagos — accessible only by the black invitation. Time stops at midnight; the gavel never lies.",
+  "notes": "Prize-driven elimination: each round someone is 'bought out' and vanishes. The artifact is the ultimate prize. Keep stakes glittering and fatal.",
+  "chapterTitle": "Chapter",
+  "mdFiles": [
+    "book.md"
+  ],
+  "htmlFiles": [
+    "book.html"
+  ],
+  "indexInject": null,
+  "mdHeadingLevel": 2,
+  "targetWords": 2000,
+  "apiTimeoutMs": 600000,
+  "maxTokens": 16384
+}
