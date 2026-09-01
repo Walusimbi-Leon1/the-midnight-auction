@@ -186,5 +186,175 @@ The Host's smile, painted and eternal, seemed to widen.
 
 "You."
 
+## Chapter Thirty-One: The Gavel Never Lies
+
+The word hung in the air like smoke from a extinguished candle. The Intern felt it settle on her skin, on her tongue, in the hollow where her heartbeat had been a moment before. *You.* Not a piece of the mirror. Not a confession. Her.
+
+"I don't understand," she said, though she did. She had understood since the moment she'd found the invitation in that drawer, under those old photographs, beneath the weight of a life that had ended before its story was told. She had understood the way you understand a fever: dimly, dangerously, with the certainty that it will break you before it leaves.
+
+"The final lot," the Host repeated, savoring the words like a sommelier tasting a rare vintage, "is the bidders themselves. You've all known this. You've all felt it, like a splinter beneath the skin. The question was never *if* you would be sold. The question was *who* would hold the gavel when the moment came."
+
+Renner's hands, which had been folded so still for so long, finally moved. He reached into his jacket—a slow, deliberate motion, the kind a man makes when he wants you to see exactly what he's reaching for. What emerged was not a weapon. It was a photograph.
+
+"Isolde," he said, his voice rough as gravel dragged across concrete. "Do you know what this is?"
+
+Isolde Vane's practiced smile flickered. She leaned forward, her eyes narrowing, and the Intern watched something pass between them—a current, invisible and charged, that had been running beneath the surface of the evening since the first gavel fell.
+
+"A photograph," Isolde said carefully. "Of a man I've never met."
+
+"You've met him." Renner laid the photograph on the table, face up. The man in the image was young, mid-twenties, with his arm slung around a woman who was laughing at something off-camera. He was handsome in the way that unearned confidence makes a person handsome. "You've met him many times. You've met him every time you looked in the mirror."
+
+Isolde's glass, which she'd been holding, stopped halfway to her lips. "That's not possible."
+
+"His name was Marcus Vane," Renner said. "Your brother. The one who disappeared in 1989. The one your family never spoke of again. The one whose death you avenged by forging the Vermeer that ruined three museums and a dozen reputations."
+
+The silence that followed was the loudest thing the Intern had ever heard.
+
+"How—" Isolde's voice cracked. It was the first genuine sound she'd made all evening, and it was ugly and raw and beautiful. "How could you possibly—"
+
+"Because I killed him."
+
+The words fell like stones into still water. Ripples spread. Isolde's face went through a series of transformations—disbelief, horror, rage, and finally something that looked almost like relief. As if she'd been carrying a weight she didn't know she had, and someone had finally told her it was heavy.
+
+"You killed my brother," she said. Not a question. A statement. A verdict.
+
+"I killed him," Renner agreed. "He was my first contract. The first time I took a life for money. I was twenty-two years old, and I was terrified, and I did it anyway because I needed the money to pay for my mother's surgery." He paused. "She died anyway. Three weeks later. The surgery bought her six extra days."
+
+The Intern watched Isolde's hands. They were shaking. The hands of a woman who had spent thirty years perfecting the art of control, now betraying her completely.
+
+"Why are you telling me this?" Isolde asked. "Why now?"
+
+"Because I've spent thirty years carrying that kill like a stone in my chest," Renner said. "And I've spent thirty years wondering what happened to the man I killed. Whether he had a family. Whether anyone mourned him. Whether the money I was paid was worth the weight of his memory." He pushed the photograph toward her. "I bid this. The confession. The truth. The only thing I've never been able to give anyone."
+
+The Host was very still behind his mask. "An unusual bid," he said. "But not unprecedented."
+
+"You said that before," the Intern said quietly. "When I bid my watch."
+
+"I say many things, child." The Host's voice was silk and shadow. "That does not make them any less true."
+
+Isolde stared at the photograph. Her fingers reached out, trembling, and touched the edge of the image—the young man's face, frozen in time, forever laughing at a joke no one would ever hear the punchline to.
+
+"I bid the Vermeer," she said finally, her voice barely a whisper. "The original. The one I've kept hidden in a vault in Zurich. The one that would prove I'm the greatest forger who ever lived—and the greatest fraud."
+
+The Host tilted his head. "You have the original?"
+
+"I have the original." Isolde's smile was bitter. "I've had it for thirty years. The secret I bid was never the secret of how I made it. It was the secret that I never made it at all. I stole it. From Marcus. Before he died."
+
+The room seemed to tilt. The Intern felt the world shift beneath her, the foundations of everything she'd assumed about the evening cracking like ice over a frozen lake.
+
+"He brought it home," Isolde continued, her voice gaining strength. "A Vermeer he'd found in some estate sale in Amsterdam. He didn't know what it was. He thought it was a reproduction, a nice piece to hang over the fireplace. But I knew. I recognized it from the auction catalogues, from the art history books I'd devoured as a girl. It was real. And I wanted it."
+
+"So you killed him," Renner said.
+
+"I didn't kill him." Isolde's voice was sharp. "I stole from him. I took the painting and I replaced it with a forgery so perfect that even he couldn't tell the difference. And then I sold my forgery to a museum, and I kept the original, and I've been guarding it ever since—because I knew that if anyone ever discovered the truth, they'd have proof that I wasn't just a forger. I was a thief."
+
+"You were a thief who stole from her own brother," the Host observed. "And then someone killed him before he could discover the theft."
+
+Isolde's eyes met Renner's across the table. The distance between them seemed vast and small at once.
+
+"I didn't know," she said. "I never knew. I thought he'd simply disappeared. I thought maybe he'd discovered the theft and run away, or killed himself, or—" She stopped. "I never thought someone else had taken him. I spent thirty years mourning a man I'd wronged, and I never once considered that someone else had wronged him first."
+
+"I didn't know he had a sister," Renner said. "I didn't know he had anyone. I was just a boy with a gun and a debt, and he was just a name on a contract."
+
+The Host's voice cut through the silence like a blade. "And now you both know. The question is: what does it buy you?"
+
+The Intern understood. She had understood the shape of this auction from the beginning, the terrible architecture of it. The lots were never the artifacts. The lots were the stories. The confessions. The moments when people revealed the truths they'd buried so deep they'd forgotten they were carrying them.
+
+"I bid my confession," Isolde said. "The theft. The lie. The thirty years I've spent hiding from it."
+
+"I bid my confession," Renner said. "The kill. The guilt. The thirty years I've spent carrying it."
+
+The Host turned to the Intern. "And you, child? What do you bid?"
+
+The Intern looked down at the mirror fragments on the table before her. Three pieces of silver, cold and patient, waiting to be united into something terrible and wonderful. She thought about her predecessor, the woman who had died before she could attend. She thought about the invitation in that drawer, under those old photographs. She thought about what she'd discovered, investigating the woman's life, tracing her steps backward through time until she'd found the truth.
+
+She thought about the last photograph in that drawer. A woman in a hospital uniform, smiling at a man in a suit. A man whose face she had seen before, in a different context, beneath a different name.
+
+She thought about the name on her mother's watch. The name engraved on the back, hidden beneath the scratched crystal.
+
+*Vane.*
+
+"The Vermeer," the Intern said slowly, "was stolen from a man who was killed by an assassin hired by—" She stopped. The room was silent. She could hear her own heartbeat, loud and insistent in her ears. "—my grandmother."
+
+Isolde's face went white. "That's not possible. I don't have—"
+
+"Your mother," the Intern said. "She had a daughter before you. A daughter she gave up for adoption. A daughter who grew up in poverty, who worked triple shifts at a hospital, who wore a watch every day of her life." She held up her mother's timepiece. "A watch engraved with the name Vane."
+
+"Eleanor," Isolde whispered. "She had a daughter named Eleanor."
+
+"She was my mother." The Intern's voice was steady, though her hands were shaking. "And she never knew who she was. She never knew she had a family. She died thinking she was alone in the world." She looked at Isolde across the table. "I found the invitation in my predecessor's drawer. But it wasn't her invitation. It was my mother's. She was the one who was supposed to attend. She was the one who was supposed to discover the truth."
+
+"But she died," the Host said softly. "And you came in her place."
+
+"I came in her place." The Intern set the watch on the table. "And I bid this: the truth. The whole truth. The truth that connects every person at this table—the forger, the assassin, the matriarch, the ghost. The truth that's been waiting in the dark for thirty years."
+
+The Host was silent for a long moment. When he spoke, his voice was almost reverent.
+
+"The final lot," he said, "is not a thing to be won. It is a thing to be revealed. And this evening, we have revealed more than I ever could have imagined." He raised the gavel. "The auction is complete. The artifact is yours, child."
+
+The Intern looked at the mirror fragments. Three pieces of silver, cold and patient, waiting to be united into something terrible and wonderful.
+
+"What does it do?" she asked. "The wish. What does it grant?"
+
+The Host's painted smile seemed to deepen. "Whatever you desire most in this world. Whatever you would trade your soul to possess. Whatever you've been running toward your entire life."
+
+The Intern picked up the first fragment. It was warm in her hand.
+
+"I think," she said slowly, "I've been running toward this table. Toward this moment. Toward the truth of who I am and who I came from."
+
+"And now that you have it?"
+
+She looked at the watch on the table. At her mother's name, engraved on the back. At the fragments in her hand.
+
+"Now," she said, "I think I'm ready to let it go."
+
+The Host's smile faltered. It was the first crack in the porcelain mask, the first real expression the Intern had seen on his painted face.
+
+"Let it go?"
+
+The Intern nodded. She set the fragments on the table and pushed them toward the center, where they caught the light and glittered like frozen tears.
+
+"I bid the artifact," she said. "All of it. The wish. The power. The impossible thing I've been chasing since I found that invitation in the drawer." She looked around the room, at Renner and Isolde, at the empty chairs where Madame Okwu had sat, at the watch that had stopped at 11:57, four minutes before the end. "I bid it for the truth I've already won."
+
+The silence was absolute. The gavel hung in the air.
+
+"Going once," the Host said.
+
+"Is that allowed?" Isolde whispered. "Can she bid the prize?"
+
+"Going twice," the Host continued, as if she hadn't spoken.
+
+The Intern felt the weight of the room on her shoulders. She thought about her mother, who had died alone, never knowing she had a family. She thought about her predecessor, the woman who had accepted an invitation meant for someone else, who had died before she could attend. She thought about the truth she had uncovered, the connections that bound them all together like threads in a tapestry.
+
+"Going three times."
+
+The gavel fell.
+
+"The lot goes to the intern."
+
+The Host's voice was hollow, almost broken. "You've won the auction, child. But you've refused the prize. Do you understand what that means?"
+
+The Intern nodded. "It means I'm free."
+
+The Host was silent for a long moment. Then he reached up and removed his mask.
+
+The Intern expected to see a face. What she saw instead was a void—a darkness that seemed to swallow the light around it, a shape that was almost human but not quite. And in that darkness, there was a voice, soft as silk and sharp as a blade.
+
+"You are the first," it said, "to understand the true nature of the auction."
+
+The Intern looked at the mask in the Host's hands. It was porcelain, painted with a smile that had never been real.
+
+"The auction was never about the prize," she said. "It was about the journey."
+
+The Host's void-nodded. The darkness seemed to deepen, then recede.
+
+"The gavel never lies," it said. "And neither did you."
+
+The room began to dissolve—the walls bleeding into shadow, the table fading into mist. The Intern watched it happen without fear. She had already won what she came for.
+
+She picked up her mother's watch. The hands were still frozen at 11:57. But as she held it, she felt a tiny movement beneath her fingers. A tick. A breath.
+
+The hands began to move.
+
 ---
 
