@@ -356,5 +356,113 @@ She picked up her mother's watch. The hands were still frozen at 11:57. But as s
 
 The hands began to move.
 
+## The Gavel Falls
+
+The watch hands moved.
+
+Eleven fifty-eight. The Intern felt the vibration through her palm like a distant heartbeat, tentative at first, then stronger. The crystal that had been scratched and dull for decades suddenly caught the light and threw it back in a prismatic arc across the dissolving room.
+
+"Time," Isolde breathed, "has started again."
+
+The Intern didn't answer. She was watching the shadow where the Host had stood. The void was receding, folding in on itself like a curtain being drawn, and for a single moment she saw something that made her breath catch—a man, ordinary and unremarkable, with tired eyes and a scar along his jaw. He was holding the porcelain mask against his chest like a shield. Then the darkness swallowed him whole and he was gone.
+
+The room was almost empty now. The table had vanished. The chairs had dissolved into mist. The mirror fragments lay on the floor where the Intern had pushed them, still glittering, still waiting.
+
+Renner moved first. He crossed the space between them with the quiet lethality of a predator who had forgotten how to walk any other way, and stopped before the fragments. He looked down at them for a long moment. Then he knelt.
+
+"I've been carrying my confession for thirty years," he said, his voice rough as gravel. "I thought bidding it would set me free. I didn't understand—" He picked up a fragment. It caught the light and threw his reflection back at him, distorted and strange. "—that the confession was never the weight. The weight was the silence *around* the confession."
+
+Isolde came to stand beside him. She was trembling, but her voice was steady. "I spent thirty years running from the Vermeer. From the theft. From the lie. I thought if I could just get far enough, fast enough, I could outrun what I'd done." She laughed, a hollow sound. "But you can't outrun a thing that lives inside you."
+
+The Intern watched them, these two strangers who had been bound together by a crime committed before she was born. She thought about her mother, Eleanor, working triple shifts at a hospital, never knowing that the woman who had abandoned her was a world-renowned forger who had faked her own disappearance. She thought about the man in the suit in that last photograph, the man whose face she had recognized. She thought about the name on the watch.
+
+"Your mother," Isolde said, as if reading her thoughts, "was she happy?"
+
+The Intern considered the question. She thought about Eleanor's laugh, bright and uncomplicated. She thought about the way her mother had hummed while she cooked, off-key and unconcerned. She thought about the stack of photographs in that drawer, each one carefully labeled in a steady hand. *Eleanor and Marie, 1972. Eleanor and James, 1975. Eleanor and her daughter, 1988.*
+
+"She was happy," the Intern said. "She didn't know who she was, but she was happy."
+
+Isolde's face crumpled. For the first time, the mask of the elegant forger fell away, and the Intern saw the woman beneath—a woman who had spent thirty years mourning a daughter she had given away, a woman who had never known that daughter had grown into someone who would smile and laugh and love.
+
+"I'm sorry," Isolde whispered. "I'm so sorry."
+
+"I know," the Intern said. "And that's enough."
+
+The fragments on the floor began to glow. It was a soft light, warm and golden, like the first light of dawn. The Intern watched as they rose into the air, one by one, and began to drift toward each other. They moved slowly, almost reverently, as if they had been waiting for this moment for centuries.
+
+"What's happening?" Renner asked.
+
+"The artifact," the Intern said. "It's completing itself."
+
+The three pieces came together with a sound like a bell being struck. The light flared, blinding, and then subsided. In the center of the space where the room had been, a mirror floated—whole and unbroken, its surface dark and reflective as a pool of still water.
+
+The Intern approached it slowly. She could see herself in the glass, but there was something different about her reflection. It was younger, perhaps. Softer. It wore her mother's smile.
+
+"The wish," a voice said from everywhere and nowhere. "The artifact is complete. The wish is yours."
+
+The Intern looked at the mirror. She thought about all the things she could wish for. She could bring her mother back. She could erase the theft, the lie, the thirty years of silence. She could rewrite history so that Eleanor had never been abandoned, had never worked triple shifts, had never died alone.
+
+But she had already told the truth. She had already uncovered the connections that bound them all together. She had already won the only thing that mattered.
+
+"I already made my wish," she said. "I bid it. I refused the prize. I'm free."
+
+The mirror rippled. The reflection smiled.
+
+"Then the mirror is yours," the voice said. "Not as a prize, but as a gift. A reminder of what you've won."
+
+The Intern reached out and touched the glass. It was cold, but not unpleasantly so. She felt a vibration pass through her fingers, a hum of ancient power, and then the mirror shrank. It folded in on itself, becoming smaller and smaller, until it was no larger than a coin.
+
+She picked it up. It was warm now, and it fit perfectly in her palm.
+
+"Is that it?" Renner asked. "The artifact? The thing people have killed for, died for, erased themselves for?"
+
+The Intern closed her fingers around the mirror-coin. She could feel it pulsing, waiting. She could feel the wish it contained, coiled and patient, ready to be unleashed.
+
+"It's not about the artifact," she said. "It never was. It's about what you're willing to trade for it."
+
+She opened her hand. The coin was gone.
+
+Isolde stared. "Where—"
+
+"I let it go," the Intern said. "Just like I let go of the prize. Just like I let go of my mother's watch." She looked at her palm, empty and clean. "The only way to truly win the auction is to refuse to play."
+
+Around them, the darkness began to lift. The Intern saw walls forming, solid and real. She saw a door, plain and wooden, with a brass handle that gleamed in the returning light. She saw the outline of a city through a window—Tokyo, perhaps, or Venice, or Lagos. She couldn't tell. It didn't matter.
+
+Renner looked at the door. "What happens now?"
+
+"Now," the Intern said, "we go home."
+
+Isolde hesitated. "Is it that simple?"
+
+The Intern smiled. It was her mother's smile, the one that had appeared in a hundred photographs, the one that had never dimmed even through poverty and loss and loneliness.
+
+"Nothing is simple," she said. "But that's the point. We carry our confessions with us. We carry our truths. We carry the weight of what we've done and what's been done to us. And we keep going."
+
+She walked toward the door. Renner fell into step beside her. Isolde followed, her heels clicking on the newly solid floor.
+
+The Intern reached for the handle. It was cool beneath her fingers.
+
+"Wait," Renner said. "What about the others? Madame Okwu. The ones who were erased. What happens to them?"
+
+The Intern paused. She thought about Madame Okwu, who had traded her family's deepest secrets for a fragment that might have saved her grandchildren. She thought about the other bidders, the ones who had vanished in earlier rounds, their names unremembered, their stories unwritten.
+
+"They made their choices," she said. "They bid what they were willing to lose."
+
+She opened the door.
+
+Beyond it, the world waited—ordinary and extraordinary, broken and beautiful, full of secrets and confessions and the constant possibility of redemption. The Intern stepped through. The sun was rising.
+
+Behind her, the door closed. The auction was over.
+
+But the gavel never truly falls silent, and somewhere beneath another city, in another sealed ballroom, another group of twelve was receiving their invitations. The cycle would continue. The confessions would be told. The mirror would reform and shatter and reform again.
+
+That was the nature of the thing. That was the shape of the story.
+
+The Intern walked into the light, her mother's watch in her pocket, its hands moving steadily forward for the first time in thirty years. She had won the only prize that mattered: the truth of who she was, and the freedom to become whoever she chose to be next.
+
+The gavel fell one last time.
+
+And the auction was complete.
+
 ---
 
